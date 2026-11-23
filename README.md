@@ -1,4 +1,180 @@
-# Digiloovtöö mall
+# Digirada
+
+Õpetaja digipädevuse arendamise platvorm (TLÜ "Õpikeskkonnad" grupitöö).
+
+**Live:** https://digirada.laserdaja.ee · **Praegune versioon:** 0.7.1 (vaata allpool [Versioonid](#versioonid))
+
+## Sisukord
+
+* [Sisu](#sisu)
+* [Ülesandetüübid](#ülesandetüübid)
+* [Arendus](#arendus)
+* [Näidiskoodid](#näidiskoodid-ainult-arenduseks)
+* [Serverisse paigaldamine](#serverisse-paigaldamine)
+* [Seaded](#seaded)
+* [Versioonid](#versioonid)
+
+## Sisu
+
+* `themes/digirada` on plokiteema: välimus, värvid (`theme.json`) ja komponendid (`assets/css/components.css`)
+* `plugins/digirada-core` sisaldab kogu loogikat: rollid, koodiga sisselogimine, moodulid ja ülesanded, docx kontroll, tehisaru kontroll, enesetest ja haldus
+
+## Ülesandetüübid
+
+| Tüüp | Kuidas kontrollitakse |
+|---|---|
+| Valikvastus | üks õige vastus |
+| Lihtne kinnitus | õpetaja märgib ülesande tehtuks |
+| H5P | H5P teatab õigest lahendusest või piisab läbivaatamisest |
+| Wordi fail | automaatkontroll: pealkirjad, loend, asendustekst, tabeli päis |
+| Tekstivastus või pilt | tehisaru hindab kriteeriumide järgi, ilma tehisaruta hindab õpetaja end ise |
+
+## Arendus
+
+1. Local by Flywheel, sait `digirada`. Repo juur on `app/public/wp-content/`.
+2. Aktiveeri teema **Digirada** ja plugin **Digirada Core**.
+3. Plugin loob esimesel avamisel vajalikud lehed. Näidisandmed (12 moodulit, näidiskool, koodid) lae vajadusel WP Admin, Digirada lehelt nupuga "Lae näidisandmed".
+
+## Näidiskoodid (ainult arenduseks)
+
+Need tekivad ainult näidisandmete laadimisel ja on kergesti arvatavad. **Ära lae näidisandmeid live serverisse.**
+
+* Õpetaja: `NÄIDIS-4821`
+* Kooli haldur: `NÄIDIS-HALDUR-2026`
+* Digiraja haldur: `DIGIRADA-HALDUR-2026`
+
+Päris koode ei panda kunagi repositooriumisse. Need jagatakse isiklikult.
+
+## Serverisse paigaldamine
+
+Live serveris on ainult WP Admin ligipääs.
+
+1. Tõsta versiooninumbrit: plugin failis `digirada-core.php` (päis ja `DIGIRADA_VERSION`), teema failis `style.css`.
+2. Paki `plugins/digirada-core` ja `themes/digirada` eraldi zip failideks (kaust zipi juures, ilma `.DS_Store` failideta).
+3. Pluginad, Lisa uus, Laadi plugin üles. Vali "Asenda praegune üleslaaditud versiooniga".
+4. Välimus, Teemad, Lisa uus, Laadi teema üles. Vali "Asenda praegune üleslaaditud versiooniga".
+5. Kontrolli, et lehe allservas on uus versiooninumber.
+6. Lisa allpool [Versioonid](#versioonid) alla uue versiooni kirje.
+
+Tagasi saab minna, kui laadid samamoodi üles eelmise versiooni zipi. Andmebaasi see ei muuda.
+
+## Seaded
+
+**Tehisaru (Gemini):** WP Admin, Digirada, Tehisaru (Gemini). Sisesta Google AI Studio API võti ja mudel (vaikimisi `gemini-3.5-flash-lite`), seejärel vajuta "Testi ühendust".
+
+Kui on ligipääs failile `wp-config.php`, võib seal kasutada ka konstante. Need on eelistatud WP Admini seadetele:
+
+* `DIGIRADA_GEMINI_KEY`, `DIGIRADA_GEMINI_MODEL` tehisaru jaoks
+* `DIGIRADA_PRIVATE_DIR` esitatud failide kausta jaoks väljaspool veebijuurt (vaikimisi `../digirada-private`)
+
+**NB!** Koodide räsi võti on `wp_salt('auth')`. Kui serveri soolasid muudetakse, lakkavad kõik koodid töötamast ja need tuleb uuesti luua.
+
+## Versioonid
+
+Uusim versioon on alati kõige üleval. Iga versiooni juures on lühiülevaade ja täpne ülevaade avanevate plokkidena.
+
+<!--
+Uue versiooni mall (kopeeri see 0.7.1 kohale):
+
+### X.Y.Z (PP.KK.AAAA)
+
+**Plugin** X.Y.Z · **Teema** X.Y
+
+**Lühiülevaade**
+
+* ...
+
+<details>
+<summary><strong>Uus</strong></summary>
+
+* ...
+
+</details>
+
+<details>
+<summary><strong>Muudetud</strong></summary>
+
+* ...
+
+</details>
+
+<details>
+<summary><strong>Parandatud</strong></summary>
+
+* ...
+
+</details>
+-->
+
+### 0.7.1 (24.11.2026)
+
+**Plugin** 0.7.1 · **Teema** 0.3
+
+**Lühiülevaade**
+
+* Moodulid koosnevad nüüd mitmest ülesandest, mis avanevad järjest.
+* Tehisaru (Gemini) kontrollib ka avatud vastuseid: teksti ja pilti.
+* Mooduli leht on ümber tehtud, et õpitee ja edenemine oleks selgelt näha.
+* Värvid näitavad olekut ja kirjad on vanemale sihtrühmale suuremad.
+* Adminis saab mooduleid peita ja Gemini võtme otse WP Adminis seadistada.
+
+<details>
+<summary><strong>Uus</strong></summary>
+
+* **Mitmesammulised moodulid.** Moodulisse saab lisada mitu ülesannet, mida õpetaja lahendab järjest. Järgmine ülesanne avaneb alles siis, kui eelmine on õigesti tehtud.
+* **Sammulukk ka serveris.** Ülesandeid ei saa vahele jätta ka vormi käsitsi muutes.
+* **Uus ülesandetüüp "Tekstivastus või pilt".** Admin määrab 2 kuni 6 kriteeriumi ja õpetaja esitab teksti (näiteks prompt) või pildi (näiteks Canva ekraanipilt). Tehisaru hindab tööd iga kriteeriumi järgi ja annab soovituse. Ilma tehisaruta hindab õpetaja end ise.
+* **H5P ülesanded.** Ülesandeks saab valida H5P sisu. Sooritusena saab valida "Nõua õiget vastust" või "Piisab läbivaatamisest" (esitlused, infokaardid).
+* **Moodulite peitmine.** Moodulite nimekirjas on valikud "Peida õpetajate eest" ja "Too nähtavale", lisaks hulgitoiming ja filter "Peidetud". Sisu ja tulemused jäävad alles. Kui peidetud moodul on teise mooduli eeldus, kuvatakse hoiatus.
+* **Tehisaru seaded WP Adminis.** Digirada lehel saab sisestada Gemini API võtme ja mudeli ning testida ühendust. WordPressi konfiguratsioonifaili seaded on endiselt eelistatud.
+* **Versiooninumber** on nähtav iga lehe allservas.
+
+</details>
+
+<details>
+<summary><strong>Muudetud</strong></summary>
+
+* **Mooduli leht:** tagasilink moodulite juurde, olekusilt (Sooritatud, Pooleli, Alustamata), edenemisriba, klikitav sammude riba ja "Sinu õpitee" ülesannete nimekirjaga. Sooritatud moodulil on nupp "Järgmine moodul".
+* **Tagasiside leht:** suur olekukaart, roheline "Sooritatud" või kollane "Ei sooritatud".
+* **Värvid näitavad tähendust:** roheline on hästi, kollane on hoiatus või veel mitte, sinakas on tehisaru soovitus. Veateated on punase asemel kollased.
+* **Loetavus:** põhitekst 18 px, väikesed tekstid 13 px asemel 16 px, sildid 14 px.
+* **Ühtsed nupud:** kõik nupud on 48 px kõrged, väike variant 40 px. Lisandus kolmanda astme nupp (sinine tekst ilma taustata).
+* **Märkeruudud ja raadionupud** on suured klikitavad read (22 px) ja valitud rida muutub värviliseks.
+* **Seaded:** iga osa on oma kaardil ja teksti suuruse valikul on näidis "Aa". Lisandus selgitus, miks sisselogimise koodi ei näidata.
+* **Töölaud:** kui kõik moodulid on tehtud, on "Vaata saavutusi" põhinupp.
+
+</details>
+
+<details>
+<summary><strong>Parandatud</strong></summary>
+
+* Adminis loodud uued moodulid ei olnud õpetajale lahendatavad, sest kasutaja leht luges vanu välju.
+* Esitamine läks alati esimese ülesande alla.
+* Tagasiside teatas "Moodul lõpetatud" juba pärast esimest ülesannet.
+* Gemini vastus lõigati pooleks, kui see tuli mitmes osas. Vastuse pikkuse limiit oli liiga väike.
+* Ülekoormuse korral (vead 429 ja 503) proovitakse päringut automaatselt uuesti.
+* Kriteeriumide nimekirjas olid tühjad ruudud, mis nägid välja nagu märkeruudud.
+* Tehisaru kastis oli vale teade "Tehisaru ei otsusta sooritamist" ülesandetüübis, kus tehisaru otsustab.
+* Seadete lehe vahed ei rakendunud inline stiili tõttu.
+
+</details>
+
+<details>
+<summary><strong>Teada olevad piirangud</strong></summary>
+
+* Tasuta Gemini tase võib päringuid mudeli treenimiseks kasutada. Kasuta ainult testsisu.
+* Tasuta mudelil on päevane limiit. Kui see täitub, läheb platvorm üle enesehindamisele.
+* Pildi hindamine on ebatäpsem kui teksti hindamine.
+* H5P sisu, millel pole hinnatavat küsimust, vajab valikut "Piisab läbivaatamisest".
+
+</details>
+
+### 0.6 ja varasemad
+
+Muudatuste logi algab versioonist 0.7.1. Varasemad versioonid olid arendusjärgud enne esimest testimist kursakaaslastega.
+
+<details>
+<summary># Digiloovtöö mall</summary>
 
 See repositoorium on GitHubi mall digiloovtöö jaoks.  
 Malli eesmärk on anda õpilastele ja juhendajatele kohe kasutatav tööruum, kus on olemas:
@@ -118,3 +294,4 @@ Kui kasutate alguse issue'de loomise töövoogu:
 - `WIKI` kaust ei ole sama asi mis GitHubi eraldi **Wiki** funktsioon.
 - Kõiki faile ei pea täitma korraga.
 - Failid on mallid, mida võib projekti järgi kohandada.
+</details>
