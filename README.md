@@ -127,6 +127,7 @@ Uue versiooni mall (kopeeri see 0.7.1 kohale):
 * **Selgitus õigele vastusele.** Valikküsimusele saab lisada selgituse, mida näidatakse pärast õiget vastust.
 * **Väline tööriist.** Ülesandele saab lisada aadressi ja nupu teksti. Õpetaja näeb kaarti "Selles sammus töötad teises keskkonnas" koos juhisega, kuidas tagasi tulla. Pildi ülesande juures on ka ekraanipildi tegemise klahvid.
 * **Mooduli kopeerimine.** Moodulite nimekirjas on "Kopeeri moodul". Koopia tekib mustandina koos ülesannete, seadete ja valdkonnaga.
+* **Demomoodul ühe nupuga.** WP Admin, Digirada lehel loob nupp "Loo demomoodul" testmooduli koos piltide ja Wordi põhjafailiga (mustandina).
 
 </details>
 
