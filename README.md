@@ -2,7 +2,7 @@
 
 Õpetaja digipädevuse arendamise platvorm (TLÜ "Õpikeskkonnad" grupitöö).
 
-**Live:** https://digirada.laserdaja.ee · **Praegune versioon:** 0.7.1 (vaata allpool [Versioonid](#versioonid))
+**Live:** https://digirada.laserdaja.ee · **Praegune versioon:** 0.8 (vaata allpool [Versioonid](#versioonid))
 
 ## Sisukord
 
@@ -23,9 +23,10 @@
 
 | Tüüp | Kuidas kontrollitakse |
 |---|---|
-| Valikvastus | üks õige vastus |
+| Valikvastus | üks õige vastus, variandid võivad olla ka pildid |
 | Lihtne kinnitus | õpetaja märgib ülesande tehtuks |
 | H5P | H5P teatab õigest lahendusest või piisab läbivaatamisest |
+| Vorminda siin | redaktor platvormis, automaatkontroll: pealkirjad, loend, asendustekst |
 | Wordi fail | automaatkontroll: pealkirjad, loend, asendustekst, tabeli päis |
 | Tekstivastus või pilt | tehisaru hindab kriteeriumide järgi, ilma tehisaruta hindab õpetaja end ise |
 
@@ -105,6 +106,56 @@ Uue versiooni mall (kopeeri see 0.7.1 kohale):
 
 </details>
 -->
+
+### 0.8 (24.11.2026)
+
+**Plugin** 0.8 · **Teema** 0.4
+
+**Lühiülevaade**
+
+* Uus ülesandetüüp "Vorminda siin": õpetaja harjutab vormindamist otse platvormis, enne kui teeb sama päris Wordis.
+* Valikküsimuse vastusevariandid võivad olla pildid.
+* Ülesande juurde saab lisada välise tööriista nupu, mis avab tööriista uues aknas.
+* Mooduli saab kopeerida koos kõigi ülesannetega.
+* Muudatused tulid kursakaaslaste testi tagasisidest: vähem akende vahel liikumist.
+
+<details>
+<summary><strong>Uus</strong></summary>
+
+* **"Vorminda siin".** Platvormis on Wordiga sarnane redaktor. Admin annab lähteteksti ja pildi, õpetaja vormindab pealkirjad, nummerdatud loendi ja pildi kirjelduse. Kontroll kasutab samu reegleid nagu Wordi faili ülesanne. Tekst jääb alles, kui midagi on puudu, ja nupuga "Alusta algsest tekstist" saab otsast alustada.
+* **Piltidega valikküsimus.** Igale variandile saab lisada pildi. Pildid on õpetajale suurte kaartidena kõrvuti.
+* **Selgitus õigele vastusele.** Valikküsimusele saab lisada selgituse, mida näidatakse pärast õiget vastust.
+* **Väline tööriist.** Ülesandele saab lisada aadressi ja nupu teksti. Õpetaja näeb kaarti "Selles sammus töötad teises keskkonnas" koos juhisega, kuidas tagasi tulla. Pildi ülesande juures on ka ekraanipildi tegemise klahvid.
+* **Mooduli kopeerimine.** Moodulite nimekirjas on "Kopeeri moodul". Koopia tekib mustandina koos ülesannete, seadete ja valdkonnaga.
+
+</details>
+
+<details>
+<summary><strong>Muudetud</strong></summary>
+
+* **Tulemuse leht:** plokkide vahel on rohkem õhku ja nõuete read on hõredamad.
+* **"Sinu vastus"** on oma kaart sinise äärejoonega. Pildiga vastuse puhul on näha valitud pilt.
+* **Wordi ülesanne:** "Enne esitamist kontrolli" on tavaline nimekiri, mitte tühjad ruudud.
+* **Tervitus:** kui kasutaja nimi on e-posti aadress, näidatakse ainult eesnime osa.
+
+</details>
+
+<details>
+<summary><strong>Parandatud</strong></summary>
+
+* Plokiteema muutis redaktori tekstis jutumärgid eesti jutumärkideks, mistõttu pildi aadress läks katki.
+* Redaktorisse kirjutatud nurksulgudes tekst oleks võinud käivituda lühikoodina.
+
+</details>
+
+<details>
+<summary><strong>Teada olevad piirangud</strong></summary>
+
+* Redaktoris ei saa uusi pilte üles laadida. Pilt tuleb admini lähtetekstist.
+* Tabeli päiserida saab kontrollida ainult Wordi faili ülesandes.
+* Pildi lisamise eelvaade valikküsimuse tulemuses töötab ainult vastustele, mis on antud alates versioonist 0.8.
+
+</details>
 
 ### 0.7.1 (24.11.2026)
 
