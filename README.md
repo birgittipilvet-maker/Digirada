@@ -107,6 +107,44 @@ Uue versiooni mall (kopeeri see 0.7.1 kohale):
 </details>
 -->
 
+## 0.9 (26.11.2026)
+
+**Lühidalt**
+* Tekstiülesandes saab valida, kas tööd kontrollib tehisaru või hindad ise.
+* Uus privaatsuse ja kasutustingimuste leht.
+* Mooduli koostaja näeb hoiatusi, kui ülesandes on midagi puudu.
+* Koolil võib olla mitu haldurit, haldurit saab vahetada.
+* Peatatud kasutaja logitakse kohe välja.
+
+<details>
+<summary>Täpne ülevaade</summary>
+
+### Uus
+* **Tehisaru või enesehindamine.** Tekstiülesandes valib õpetaja, kas tööd kontrollib Google Gemini või hindab ta ise kriteeriumide järgi. Valiku juures on teade, et tehisaru kontrolli korral saadetakse tekst ja pilt Google'ile.
+* **Privaatsus ja kasutustingimused.** Leht luuakse automaatselt ja määratakse WordPressi privaatsuslehe kohale. Link on jaluses ja tehisaru teate juures.
+* **Mooduli koostaja hoiatused.** Ülesande kaardil on kollane raam ja nimekiri sellest, mis on puudu: tühi lähtetekst, pildireegel ilma pildita, alla kahe vastusevariandi, puuduv Wordi põhifail, puuduvad kriteeriumid või valimata H5P sisu.
+* **Mitu haldurit kooli kohta.** Koolide lehel on iga kooli kaardil "Lisa haldur". Sama kooli õpetaja saab tõsta halduriks ja tema sooritused jäävad alles.
+* **Kooli nime muutmine** kooli kaardil.
+
+### Muudetud
+* Koolide leht on kaartidena: olek, õpetajate arv, haldurid ning iga halduri juures "Uus kood" ja "Peata".
+* Hoiatus, kui koolil pole ühtegi aktiivset haldurit, ja soovitus lisada teine haldur.
+* Redaktori sammus ei näidata välise tööriista (Canva) kasti. Adminis on lingi rida "Vorminda siin" tüübi puhul peidetud.
+* Info koolile ja privaatsuslehel on kirjas, mida kooli haldur näeb: õpetaja nime, e-posti ja läbitud moodulite arvu, mitte enesetesti tulemusi ega vastuseid.
+
+### Parandatud
+* Peatatud õpetaja või peatatud kooli kasutaja logitakse kohe välja, mitte alles järgmisel sisselogimisel.
+* Peatatud koodiga sisselogimisel öeldakse "konto või kool on peatatud", mitte "koodi ei leitud".
+* Õpetajate lisamisel ei lõhu koma enam nime ("Kask, Mari").
+* Sama nimekirja teist korda kleepides ei teki topelt õpetajaid. Vahele jäänud ridade juures on põhjus.
+* Sama nimega kooli ei saa lisada kaks korda.
+
+### Teada olevad piirangud
+* Tehisaru kasutab Gemini tasuta taset. Enne päris kasutust on vaja tasulist taset, sest tasuta taset ei tohi kasutada EMP kasutajatele.
+* Kooli haldur ei saa õpetajat eemaldada, ainult peatada.
+
+</details>
+
 ### 0.8 (24.11.2026)
 
 **Plugin** 0.8 · **Teema** 0.4
