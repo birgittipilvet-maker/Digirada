@@ -2,7 +2,7 @@
 
 Õpetaja digipädevuse arendamise platvorm (TLÜ "Õpikeskkonnad" grupitöö).
 
-**Live:** https://digirada.laserdaja.ee · **Praegune versioon:** 0.8 (vaata allpool [Versioonid](#versioonid))
+**Live:** https://digirada.laserdaja.ee · **Praegune versioon:** 1.0 (vaata allpool [Versioonid](#versioonid))
 
 ## Sisukord
 
@@ -106,6 +106,32 @@ Uue versiooni mall (kopeeri see 0.7.1 kohale):
 
 </details>
 -->
+## 1.0 (04.12.2026)
+
+**Lühidalt**
+* Sisseloginud kasutaja suunatakse avalehelt otse oma lehele.
+* Uuendatud sisselogimiskaart: rohkem õhku, suurem nupp, teade tühja koodi korral.
+* Avaleht ei keri ja taustal on dekoratiivne märk.
+* Logofailides on kiri teisendatud kujunditeks.
+
+<details>
+<summary>Täpne ülevaade</summary>
+
+### Uus
+* **Suunamine töölauale.** Sisseloginud kasutaja, kes avab avalehe, suunatakse kohe oma lehele (õpetaja töölauale, kooli haldur kooli haldusse, Digiraja haldur koolidesse). `?avaleht=1` näitab avalehte siiski.
+* **Teade tühja koodi korral.** Kui vajutada „Sisene“ tühja väljaga, tuleb teade „Sisesta oma kood“. Brauseri ingliskeelset hüpikut enam ei tule.
+* **Dekoratiivne märk** avalehe vasakus allnurgas. Telefonis on see peidetud.
+
+### Muudetud
+* Sisselogimiskaart: suurem pealkiri, koodiväli ja nupp, nupp on kaardi laiune, lingid on joonega eraldatud.
+* Avaleht ei keri suurel ekraanil. Väikesel ekraanil jääb kerimine alles, et nupp ei kaoks.
+* Pärast veateadet on kursor kohe koodiväljal.
+* Logofailid (`assets/brand/`) on kirjaga kujunditeks teisendatud, Inter-fonti pole vaja.
+
+### Parandatud
+* Tühi sisselogimiskatse ei lähe enam katsete piirangu hulka.
+
+</details>
 
 ## 0.9 (26.11.2026)
 
