@@ -13,8 +13,6 @@ Projekt ei ole valmis. Kõik peamised otsused teete ise:
 * milline on õpilase jaoks üks ülesanne ja kuidas ta saab tagasisidet;
 * milline näeb välja teie prototüüp.
 
-> Näide valmis lahendusest: [digirada.laserdaja.ee](https://digirada.laserdaja.ee). See on tehtud õpetajatele, teie teete oma Digiraja õpilastele. Kasutage seda ideede saamiseks, mitte kopeerimiseks.
-
 ## Kust alustada?
 
 1. Lugege läbi [projekti kirjeldus](WIKI/projekti-kirjeldus.md) ja täitke oma rühma andmed.
@@ -72,4 +70,3 @@ Hindamine ja kaitsmine on kirjeldatud [hindamisjuhendis](õpetaja%20materjalid/h
 ---
 
 Projekt põhineb [digiloovtöö mallil](https://github.com/DigiloovtooPlatvorm/digiloovtoo-mall).
-Platvormi arendajatele: [ARENDUS.md](ARENDUS.md).
