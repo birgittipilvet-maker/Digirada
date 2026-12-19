@@ -24,12 +24,16 @@ Projekt ei ole valmis. Kõik peamised otsused teete ise:
 
 ## Töö käik
 
-| Sprint | Eesmärk | Vahetulemus |
-|---|---|---|
-| 1 | Taust ja teooria | Teooria osa, valitud digioskus |
-| 2 | Persoonad, stsenaariumid ja lihtne prototüüp | Õpetaja persoonad, paberprototüüp |
-| 3 | Täpsem prototüüp ja katsetamine | Digitaalne prototüüp, katse õpetajaga |
-| 4 | Viimistlus ja kaitsmine | Valmis prototüüp, kokkuvõte, esitlus |
+Projekt algab 1. septembril 2026, kaitsmine mais 2027.
+
+| Sprint | Periood | Eesmärk | Vahetulemus |
+|---|---|---|---|
+| 0 | 1.09–11.09.2026 | Harjutus | GitHubi põhitõed |
+| 1 | 14.09–16.10.2026 | Taust ja teooria | Teooria osa, valitud digioskus |
+| 2 | 26.10–18.12.2026 | Persoonad, stsenaariumid ja lihtne prototüüp | Õpetaja persoonad, paberprototüüp |
+| 3 | 4.01–26.02.2027 | Täpsem prototüüp ja katsetamine | Digitaalne prototüüp, katse õpetajaga |
+| 4 | 8.03–23.04.2027 | Viimistlus ja kaitsmine | Valmis prototüüp, kokkuvõte, esitlus |
+| Kaitsmine | mai 2027 | Esitlus | |
 
 ## Dokumendid
 

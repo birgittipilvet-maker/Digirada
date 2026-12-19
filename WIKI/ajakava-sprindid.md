@@ -2,7 +2,8 @@
 
 Jaga projekt väiksemateks tööperioodideks ehk sprintideks. Iga sprint võiks keskenduda kindlale eesmärgile või tööetapile. Sprindid aitavad koondada tegevusi, mis tuleb teatud ajavahemikus ära teha. Nii saate tegeleda päriselt oluliste tegevustega ning jätta teised tegevused tahaplaanile. Näiteks võivad tööetapid olla: teema ja eesmärgi sõnastamine, digiloovtöö teema kinnitamine, testimine, kaitsmiseks ettevalmistumine jne.
 
-**Sprinte on digiloovtöö jooksul neli:**  
+**Sprinte on digiloovtöö jooksul neli, enne neid on harjutussprint:**  
+0. Harjutus: GitHubi põhitõed
 1. Teooriaga tutvumine, läbitöötamine ning teoreetilise osa koostamine
 2. Persoonad, stsenaariumid ja nende kinnitamine, prototüübi loomine Lo-FI
 3. Hi-Fi prototüübi loomine, lahenduse katsetamine
@@ -20,10 +21,35 @@ Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õ
 - lisa peamised ülesanded;
 - sprindi lõpus kirjuta, mis sai tehtud ja mis jäi pooleli.
 
-## Sprint 1
+## Sprint 0: Harjutus
 
 ### Periood
 - Algus: 1.09.2026
+- Lõpp: 11.09.2026
+
+### Eesmärk
+Õpime GitHubi põhitõed selgeks enne päris tööd.
+
+### Harjutusülesanded
+- [ ] Iga liige muudab brauseris faili [projekti kirjeldus](projekti-kirjeldus.md) ja lisab oma nime (commit). Abi: [Markdowni juhend](../juhendid/Markdown-juhend.md)
+- [ ] Iga liige loob ühe harjutus-issue ja määrab selle endale. Abi: [issue'de juhend](../juhendid/juhend-issuede-kohta.md)
+- [ ] Lohistage issue'd Kanbanil veergu "Tehtud". Abi: [Kanbani juhend](../juhendid/kanban.md)
+- [ ] Iga liige kirjutab Discussionsisse ühe küsimuse ja vastab kaaslasele. Abi: [Discussionsi juhend](../juhendid/discussions-kasutamine.md)
+- [ ] Laadige üles üks pilt (rühma foto või joonistus) ja lisage see projekti kirjeldusse
+
+### Oodatav vahetulemus
+Igal liikmel on repos vähemalt üks commit, üks issue ja üks kommentaar.
+
+### Tulemus
+Mis sai selle sprindi jooksul valmis?
+
+### Märkused
+Mis läks hästi? Mis vajab muutmist?
+
+## Sprint 1
+
+### Periood
+- Algus: 14.09.2026
 - Lõpp: 16.10.2026
 
 ### Eesmärk
