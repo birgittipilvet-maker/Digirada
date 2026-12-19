@@ -89,14 +89,15 @@ Kirjelda ootused dokumenteerimisele.
 
 Kirjelda, milline peaks olema valminud lahendus.
 
-**Kriteeriumid:**
-- 
-- 
-- 
+**Kriteeriumid (Digiraja prototüüp, näide):**
+- prototüübis on vähemalt üks õpetajale mõeldud ülesanne valitud digioskuse õppimiseks;
+- õpetaja saab ülesande kohta tagasiside (kuidas, on prototüübis näha);
+- prototüüp on persoona vajadustega kooskõlas (näiteks loetav ja lihtne vanemale õpetajale);
+- prototüüpi on katsetatud vähemalt ühe õpetajaga ja tagasiside põhjal on midagi muudetud.
 
 **Tõendus:**
-- 
-- 
+- prototüübi link või failid;
+- katse tähelepanekud ja muudatused (vahekokkuvõte või issue).
 
 
 
@@ -139,5 +140,43 @@ Näiteks:
 **Õpetaja täidab:**
 - 
 - 
-- 
+-
 
+
+## 6. Kaitsmine
+
+Kaitsmisel esitab rühm oma prototüübi ja selgitab selle seost kolme aine õpitulemustega.
+
+**Kaitsmisel näidatakse:**
+- probleemi ja sihtrühma (persoona);
+- prototüüpi ja seda, kuidas õpetaja seda kasutab;
+- katse tulemust ja tehtud muudatusi;
+- iga aine (informaatika, eesti keel, kunst) kohta vähemalt ühte õpitulemust ja selle tõendit ([õpitulemused](../WIKI/oppetulemused.md));
+- iga rühmaliikme panust.
+
+**Õpetaja täidab:**
+- Kaitsmise kestus:
+- Kaitsmise vorm:
+- Hindajad:
+
+
+## 7. Tehisaru kasutamine
+
+Tehisaru võib kasutada abivahendina, kui seda tehakse avatult.
+
+**Lubatud:**
+- ideede leidmine ja ajurünnak;
+- teksti õigekirja ja selguse kontroll;
+- piltide või ikoonide loomine prototüübi jaoks;
+- küsimuste esitamine, kui midagi jääb arusaamatuks.
+
+**Ei ole lubatud:**
+- persoonade, stsenaariumide või kokkuvõtete laskmine tehisarul valmis kirjutada ja esitamine enda tööna;
+- päris inimeste isikuandmete sisestamine tehisarule (näiteks vestluse õpetaja nimi või kool).
+
+**Kohustuslik:**
+- lõppkokkuvõttes on kirjas, milliseid tehisaru vahendeid kasutati, milleks ja millises töö osas;
+- kaitsmisel oskab rühm selgitada, mida tehisaru tegi ja mida nad ise otsustasid.
+
+**Õpetaja täidab:**
+- Täiendavad kokkulepped:

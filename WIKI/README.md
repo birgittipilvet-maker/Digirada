@@ -8,21 +8,22 @@ Siit kaustast leiad digiloovtöö projekti peamised tööfailid ja dokumentatsio
 - [Persoonad](./persoonad.md)
 - [Stsenaariumid](./stsenaariumid.md)
 - [Teooria](./teooria.md)
-- [Ajakava (üldine)](./ajakava-uldine.md)
+- [Ajakava (üldine)](./ajakava-üldine.md)
 - [Ajakava (sprindid)](./ajakava-sprindid.md)
 - [Planeeritavad issue'd](./planeeritavad-issued.md)
-- [Vahekokkuvõtted](./vahekokkuvotted.md)
+- [Õpitulemused](./oppetulemused.md)
+- [Vahekokkuvõtted](./vahekokkuvõtted.md)
 - [Retrospektiivid](./retrospektiivid.md)
-- [Lõppkokkuvõte](./loppkokkuvote.md)
+- [Lõppkokkuvõte](./lõppkokkuvõte.md)
 
 ## Kuidas seda kausta kasutada?
 
 1. Alusta faili **projekti-kirjeldus.md** täitmisest.
 2. Seejärel tee läbi analüüsifailid: **persoonad** ja **stsenaariumid**.
 3. Pane paika üldine ajakava ja sprindid.
-4. Loo töö käigus issue’d vastavalt failile **planeeritavad-issue-d.md**.
+4. Loo töö käigus issue’d vastavalt failile **planeeritavad-issued.md**.
 5. Projekti jooksul täida vahekokkuvõtteid ja retrospektiive.
-6. Projekti lõpus täida **lõppkokkuvote.md**.
+6. Projekti lõpus täida **lõppkokkuvõte.md**.
 
 ## Tähtis
 

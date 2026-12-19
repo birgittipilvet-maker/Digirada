@@ -1,45 +1,38 @@
 # Persoonad
 
-Kirjelda siin oma projekti kasutajaid lihtsal kujul.
+Persoona on väljamõeldud inimene, kes esindab teie tüüpilist kasutajat. Digiraja kasutajad on **õpetajad**, seega on ka persoonad õpetajad.
 
-## Kes on persoona?
+Looge vähemalt kaks persoonat:
+1. **Peamine persoona:** õpetaja, kellele Digirada on mõeldud.
+2. **Teine persoona:** keegi, kes saab Digirajast samuti kasu, aga ei ole peamine kasutaja (näiteks teine õpetaja või kooli juht).
 
-Persoona on kasutajagruppi esindav tüüpiline isik. Persoona ei pea olema päris, see võib olla väljamõeldud tüüpiliste omaduste põhjal. Persoonasid võiks olla vähemalt kaks. 
-1. Peamine persoona on inimene, keda te näete peamise kasutajana. Temale on toode või teenus disainitud. 
-2. Teine persoona võiks olla inimene, kes saab ka sellest tootest või teenusest kasu aga ei ole otsene sihtgrupp.
+**NB! Persoona 1 on näide. Lugege see läbi ja looge seejärel oma persoonad. Näite võite kustutada või asendada.** Parim persoona tuleb vestlusest päris õpetajaga.
 
-**NB! Esimene persoona on loodud näidiseks. Täida read enda persoona andmetega!**
-
-## Persoona 1
+## Persoona 1 (näide)
 
 ### Nimi
-Mari
+Anna Kiik
 
 ### Vanus
-14
+56
 
 ### Taust
-8.klassi õpilane, elab väikelinnas. Kasutab igapäevaselt arvutit ja telefoni nii õppimiseks kui suhtlemiseks.
+Algklasside õpetaja väikelinna koolis, õpetanud üle 30 aasta. Kasutab arvutit e-päeviku ja e-kirjade jaoks, töölehti teeb Wordis.
 
 ### Vajadused
-Vajab selget ja lihtsat keskkonda, kus kõik õppematerjalid on ühes kohas. Vajab juhiseid, mis on kergesti arusaadavad.
+Vajab lühikesi ja selgeid juhiseid, mida saab teha omas tempos. Tahab kohe näha, kas tegi õigesti.
 
 ### Ootused
-Soovib leida vajalikud õppematerjalid kiiresti ja ilma segaduseta.
+Õpitu peab olema kohe tunnis kasutatav. Ei taha pikka koolitust.
 
 ### Probleemid
-Õppematerjalid on erinevates keskkondades ja neid on raske üles leida. Vahel ei saa aru, mida täpselt tegema peab.
+Täiendkoolitused on pikad ja üldised, pärast neid ununeb kõik. Kardab, et ei saa hakkama ja teised näevad tema vigu.
 
 ### Motivatsioon
-Tahab saada häid hindeid ja olla koolis edukas.
+Tahab teha õpilastele paremaid ja loetavamaid materjale ning mitte jääda noorematest kolleegidest maha.
 
 ### Tsitaat
-*Ma tahan, et kõik oleks lihtne ja kiiresti leitav.*
-
-### Pilt
-
-<img width="500" height="750" alt="ChatGPT Image Apr 6, 2026, 06_23_49 PM" src="https://github.com/user-attachments/assets/5d69d311-6f40-4d10-a68d-fd57869207c8" />
-
+*Õpetage mulle üks asi korraga ja näidake, kas ma tegin õigesti.*
 
 ## Persoona 2
 
@@ -58,6 +51,3 @@ Tahab saada häid hindeid ja olla koolis edukas.
 ### Motivatsioon
 
 ### Tsitaat
-
-### Pilt
-

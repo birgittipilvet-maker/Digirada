@@ -4,15 +4,15 @@ Pärast persoonade loomist tehakse kasutamise stsenaariumid.md ehk jutustused v�
 
 **Stsenaarium peaks vastama küsimustele:**
 
-- õpetajad
-- digipädevust arendada
-- õpetaja saab järk-järgult arendada oma digipädevust praktiliste ülesannete kaudu, liikudes edasi alles siis, kui eelmine oskus on omandatud
-- kasutaja rollis, teadvustab, mis ta digipädevuse tase on
-- saab oma digipädevust arendada 
-- digipädevuste tasemete määramine ja läbi selle toimuv areng
-- saab vastavalt tasemele tunnistuse 
+- Kes kasutab? (milline persoona)
+- Mida ta tahab saavutada?
+- Kuidas ta Digirada samm-sammult kasutab?
+- Mida ta tunneb ja mõtleb?
+- Mis on tulemus?
 
-## Stsenaarium 1
+**NB! Stsenaarium 1 on näide. Kirjutage vähemalt kaks oma stsenaariumi oma persoonade põhjal.**
+
+## Stsenaarium 1 (näide)
 
 ### Pealkiri
 Anna Kiik soovib oma digipädevust arendada
@@ -37,40 +37,14 @@ Anna saab õpitud oskusi enda töös kasutada ja seeläbi tööd lihtsustada
 ## Stsenaarium 2
 
 ### Pealkiri
-Lily Aus, kes on oma töös harjunud kasutama traditsioonilisi õpetamismeetodei
 
 ### Kes seda teeb?
-Lily Aus, eesti keele õpetaja 
 
 ### Mida ta tahab teha?
-Ta pole väga digitehnoloogiast huvitatud ning eelistab enda paberit ja pliiatsit. Samas kõnetab teda asjaolu, et tehnoloogiaga tema töö kiireneb. 
 
 ### Kuidas see toimub?
-1. Lily saab koodi, millega logib keskkonda 
-2. Ta läbib enesetesti
-3. Peale seda saab ta suunised edasisteks tegevusteks
-4. Saab testida oma digipädevusi ja vastavalt suunitlustele õppematerjali läbida. Seejärel valida sobivad testid. 
+1. 
+2. 
+3. 
 
 ### Mis on tulemus?
-Lily saab oma tööd kiiremaks muuta 
----
-
-## Stsenaarium 3
-
-### Pealkiri
-Kaia Maasikas, digipädev direktor
-
-### Kes seda teeb?
-Koolis töötav digipädev õpetaja, kes soovib enda tedmisi arendada 
-
-### Mida ta tahab teha?
-Ta tahab lõimida digipädevuse arendamise koolitusteks. Toetata õpetajate professionaalset arengut. 
-
-### Kuidas see toimub?
-1. Ta vajab keskkonda, mis aitab arendada õpetajate digipädevusi
-3. Ta saab ligipääsu meie programmi ja logib sinna sisse 
-4. Läbib testid ja katsed, mida ta sooviks lasta õpetajatel läbida
-5. Hindab, kas programm on õpetajatele piisav 
-
-### Mis on tulemus?
-Talle meeldib keskkond, ta õpib ise ka läbi selle ja parandab ka enda digipädevust. 

@@ -25,12 +25,17 @@ Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õ
 - Lõpp:
 
 ### Eesmärk
-Kirjuta siia, mida tahate selle sprindi lõpuks saavutada.
+Saame aru, miks õpetajad digioskusi vajavad ja kuidas neid õppida. Valime digioskuse, mida meie Digirada toetab.
 
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
+### Stardiülesanded
+- [ ] Lugege läbi projekti kirjeldus ja täitke oma rühma andmed
+- [ ] Leidke 2 kuni 3 allikat õpetajate digipädevuse kohta ja tehke lühikokkuvõte failis teooria.md
+- [ ] Rääkige ühe õpetajaga: mis digioskus tal puudu on?
+- [ ] Valige üks digioskus ja kirjutage valik projekti kirjeldusse
+- [ ] (lisage oma ülesanded)
+
+### Oodatav vahetulemus
+Täidetud teooria osa ja valitud digioskus.
 
 ### Vastutajad
 - 
@@ -42,7 +47,6 @@ Mis sai selle sprindi jooksul valmis?
 ### Märkused
 Mis läks hästi? Mis vajab muutmist?
 
-
 ## Sprint 2
 
 ### Periood
@@ -50,21 +54,27 @@ Mis läks hästi? Mis vajab muutmist?
 - Lõpp:
 
 ### Eesmärk
+Saame aru, kellele Digirada loome, ning paneme paberile või digitaalselt kirja, milline see esialgu välja võiks näha.
 
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
+### Stardiülesanded
+- [ ] Looge vähemalt kaks õpetaja persoonat (üks näide on olemas)
+- [ ] Kirjutage vähemalt kaks stsenaariumi: kuidas õpetaja Digirada kasutab
+- [ ] Kavandage õpetajale üks ülesanne valitud digioskuse õppimiseks
+- [ ] Joonistage paberprototüüp: avaleht, ülesanne ja tagasiside
+- [ ] (lisage oma ülesanded)
+
+### Oodatav vahetulemus
+Persoonad, stsenaariumid ja paberprototüüp (foto repos).
 
 ### Vastutajad
 - 
 - 
 
 ### Tulemus
+Mis sai selle sprindi jooksul valmis?
 
 ### Märkused
-
-
+Mis läks hästi? Mis vajab muutmist?
 
 ## Sprint 3
 
@@ -73,20 +83,27 @@ Mis läks hästi? Mis vajab muutmist?
 - Lõpp:
 
 ### Eesmärk
+Teeme prototüübist digitaalse versiooni ja katsetame seda päris kasutajaga.
 
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
+### Stardiülesanded
+- [ ] Looge digitaalne prototüüp (näiteks Figma, Canva või Google Slides)
+- [ ] Kujundage vaated loetavaks: kiri, värvid, nupud
+- [ ] Katsetage prototüüpi vähemalt ühe õpetajaga ja kirjutage tähelepanekud üles
+- [ ] Tehke tähelepanekute põhjal vähemalt üks muudatus
+- [ ] (lisage oma ülesanded)
+
+### Oodatav vahetulemus
+Digitaalne prototüüp, katse tähelepanekud ja tehtud muudatused.
 
 ### Vastutajad
 - 
 - 
 
 ### Tulemus
+Mis sai selle sprindi jooksul valmis?
 
 ### Märkused
-
+Mis läks hästi? Mis vajab muutmist?
 
 ## Sprint 4
 
@@ -95,16 +112,24 @@ Mis läks hästi? Mis vajab muutmist?
 - Lõpp:
 
 ### Eesmärk
+Viimistleme prototüübi ja valmistume kaitsmiseks.
 
-### Peamised ülesanded
-- [ ]
-- [ ]
-- [ ]
+### Stardiülesanded
+- [ ] Parandage prototüübis viimased vead
+- [ ] Täitke lõppkokkuvõte ja õpitulemuste tõendid
+- [ ] Kirjutage, kus ja kuidas kasutasite tehisaru
+- [ ] Valmistage ette esitlus ja proovige see läbi
+- [ ] (lisage oma ülesanded)
+
+### Oodatav vahetulemus
+Valmis prototüüp, lõppkokkuvõte ja esitlus.
 
 ### Vastutajad
 - 
 - 
 
 ### Tulemus
+Mis sai selle sprindi jooksul valmis?
 
 ### Märkused
+Mis läks hästi? Mis vajab muutmist?
