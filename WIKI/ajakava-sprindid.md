@@ -8,6 +8,8 @@ Jaga projekt väiksemateks tööperioodideks ehk sprintideks. Iga sprint võiks 
 3. Hi-Fi prototüübi loomine, lahenduse katsetamine
 4. HI-FI valmis prototüüp, ettevalmistus kaitsmiseks, kokkuvõtete tegemine
 
+Projekt algab 1. septembril 2026 ja kaitsmine on mais 2027. Sprintide vahel on vaheajad.
+
 Loe rohkem sprintide kohta [Digiloovtöö õpikust](https://web.htk.tlu.ee/informaatika/digiloovtoo/chapter/sprindi-moiste-ja-selle-koht-digiloovtoos/)  
 Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õpilasele.md)
 
@@ -21,8 +23,8 @@ Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õ
 ## Sprint 1
 
 ### Periood
-- Algus:
-- Lõpp:
+- Algus: 1.09.2026
+- Lõpp: 16.10.2026
 
 ### Eesmärk
 Saame aru, miks õpetajad digioskusi vajavad ja kuidas neid õppida. Valime digioskuse, mida meie Digirada toetab.
@@ -50,8 +52,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 2
 
 ### Periood
-- Algus:
-- Lõpp:
+- Algus: 26.10.2026
+- Lõpp: 18.12.2026
 
 ### Eesmärk
 Saame aru, kellele Digirada loome, ning paneme paberile või digitaalselt kirja, milline see esialgu välja võiks näha.
@@ -79,8 +81,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 3
 
 ### Periood
-- Algus:
-- Lõpp:
+- Algus: 4.01.2027
+- Lõpp: 26.02.2027
 
 ### Eesmärk
 Teeme prototüübist digitaalse versiooni ja katsetame seda päris kasutajaga.
@@ -108,8 +110,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 4
 
 ### Periood
-- Algus:
-- Lõpp:
+- Algus: 8.03.2027
+- Lõpp: 23.04.2027
 
 ### Eesmärk
 Viimistleme prototüübi ja valmistume kaitsmiseks.

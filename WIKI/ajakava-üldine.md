@@ -5,12 +5,12 @@ Vajadusel muuda tabelit töö käigus.
 
 | Etapp | Mida selles etapis tehakse? | Kestvus |
 |---|---|---|
-| Etapp 1 |  |  |
-| Etapp 2 |  |  |
-| Etapp 3 |  |  |
-| Etapp 4 |  |  |
-| Etapp 5 |  |  |
-| Kokku |  |  |
+| 1. Taust (1.09–16.10.2026) | Teooria, vestlus õpetajaga, digioskuse valik | 7 nädalat |
+| 2. Persoonad ja paberprototüüp (26.10–18.12.2026) | Persoonad, stsenaariumid, ülesande kavand, paberprototüüp | 8 nädalat |
+| 3. Digitaalne prototüüp (4.01–26.02.2027) | Digitaalne prototüüp, katse õpetajaga, parandused | 8 nädalat |
+| 4. Viimistlus (8.03–23.04.2027) | Viimased parandused, lõppkokkuvõte, esitluse ettevalmistus | 7 nädalat |
+| 5. Kaitsmine (mai 2027) | Esitlus ja kaitsmine | 1 nädal |
+| Kokku | 1.09.2026 kuni mai 2027 | 31 nädalat |
 
 ## Näited võimalikest etappidest
 
