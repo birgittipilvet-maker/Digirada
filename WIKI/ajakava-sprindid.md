@@ -55,7 +55,7 @@ Mis läks hästi? Mis vajab muutmist?
 
 ### Periood
 - Algus: 14.09.2026
-- Lõpp: 9.10.2026
+- Lõpp: 23.10.2026
 
 ### Eesmärk
 Saame aru, milliseid digioskusi 8. klassi õpilane vajab ja kuidas neid õppida. Valime digioskuse, mida meie Digirada toetab.
@@ -87,8 +87,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 2
 
 ### Periood
-- Algus: 12.10.2026
-- Lõpp: 13.11.2026
+- Algus: 2.11.2026
+- Lõpp: 27.11.2026
 
 ### Eesmärk
 Saame aru, kellele Digirada loome, ning paneme paberile või digitaalselt kirja, milline see esialgu välja võiks näha.
@@ -121,7 +121,7 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 3
 
 ### Periood
-- Algus: 16.11.2026
+- Algus: 30.11.2026
 - Lõpp: 18.12.2026
 
 ### Eesmärk
@@ -156,7 +156,7 @@ Mis läks hästi? Mis vajab muutmist?
 
 ### Periood
 - Algus: 4.01.2027
-- Lõpp: 15.01.2027
+- Lõpp: 22.01.2027
 
 ### Eesmärk
 Viimistleme prototüübi ja valmistume kaitsmiseks.

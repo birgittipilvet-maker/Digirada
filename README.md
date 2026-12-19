@@ -27,13 +27,13 @@ Projekt algab 1. septembril 2026, kaitsmine on jaanuaris 2027 (kokku umbes pool 
 | Sprint | Periood | Eesmärk | Vahetulemus |
 |---|---|---|---|
 | 0 | 1.09–11.09.2026 | Harjutus | GitHubi põhitõed |
-| 1 | 14.09–9.10.2026 | Taust ja teooria | Teooria osa, valitud digioskus |
+| 1 | 14.09–23.10.2026 | Taust ja teooria | Teooria osa, valitud digioskus |
 | Vaheaeg | 26.10–1.11.2026 | | |
-| 2 | 12.10–13.11.2026 | Persoonad, stsenaariumid ja lihtne prototüüp | Õpilaste persoonad, paberprototüüp |
-| 3 | 16.11–18.12.2026 | Täpsem prototüüp ja katsetamine | Digitaalne prototüüp, katse klassikaaslastega |
+| 2 | 2.11–27.11.2026 | Persoonad, stsenaariumid ja lihtne prototüüp | Õpilaste persoonad, paberprototüüp |
+| 3 | 30.11–18.12.2026 | Täpsem prototüüp ja katsetamine | Digitaalne prototüüp, katse klassikaaslastega |
 | Vaheaeg | 21.12.2026–3.01.2027 | | |
-| 4 | 4.01–15.01.2027 | Viimistlus ja kaitsmine | Valmis prototüüp, kokkuvõte, esitlus |
-| Kaitsmine | 18.01–22.01.2027 | Esitlus | |
+| 4 | 4.01–22.01.2027 | Viimistlus ja kaitsmine | Valmis prototüüp, kokkuvõte, esitlus |
+| Kaitsmine | 25.01–29.01.2027 | Esitlus | |
 
 ## Dokumendid
 
