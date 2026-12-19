@@ -154,6 +154,8 @@ Kaitsmisel esitab rühm oma prototüübi ja selgitab selle seost kolme aine õpi
 - iga aine (informaatika, eesti keel, kunst) kohta vähemalt ühte õpitulemust ja selle tõendit ([õpitulemused](../WIKI/oppetulemused.md));
 - iga rühmaliikme panust.
 
+**Lõimitud ainete hindamine:** informaatika osa hindab juhendaja. Eesti keele ja kunsti osa hindavad või annavad tagasisidet nende ainete õpetajad, lähtudes [õpitulemustest](../WIKI/oppetulemused.md). Kokku leppige, kas aineõpetaja hinne läheb oma aine hindeks või digiloovtöö koondhindesse.
+
 **Õpetaja täidab:**
 - Kaitsmise kestus:
 - Kaitsmise vorm:

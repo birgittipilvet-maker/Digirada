@@ -4,6 +4,18 @@ Digirada on lõimitud digiloovtöö. Projekt arendab kolme aine õpitulemusi ja 
 
 > **Juhendajale:** õpitulemused on sõnastatud projekti põhjal III kooliastme ainekavade vaimus. Kontrollige need oma kooli õppekavaga üle ja kohandage vajaduse korral.
 
+## Lõimingu loogika
+
+Iga aine läbib projekti nagu niit: alguses kogutakse ja kavandatakse, keskel luuakse, lõpus põhjendatakse.
+
+| Sprint | Informaatika | Eesti keel | Kunst | Digipädevus |
+|---|---|---|---|---|
+| 0 Harjutus | | | | GitHubi koostöö |
+| 1 Taust | Kasutaja ja probleemi uurimine | Allikad, kokkuvõte, intervjuuküsimused | | Info otsimine |
+| 2 Persoonad | Persoonad, stsenaariumid, paberprototüüp | Stsenaariumide tekstid | Paigutus paberprototüübis | |
+| 3 Prototüüp | Digitaalne prototüüp, katse | Ülesandetekstid ja nende parandamine | Värvid, kiri, kontrast | Digisisu loomine |
+| 4 Viimistlus | Parandused, kokkuvõte | Esitlus, suuline põhjendus | Kujunduse põhjendus | Tehisaru kasutamise kirjeldus |
+
 ## Üldpädevus: digipädevus
 
 Õpilane kasutab digivahendeid eesmärgipäraselt probleemide lahendamiseks, loob digisisu ning teeb veebis turvaliselt ja vastutustundlikult koostööd.
@@ -32,15 +44,17 @@ Digirada on lõimitud digiloovtöö. Projekt arendab kolme aine õpitulemusi ja 
 ## Eesti keel
 
 Õpilane:
-1. kirjutab sihtrühmale (õpetajale) selgeid juhiseid ja ülesandetekste;
-2. kohandab keelekasutust lugejale, kasutades lihtsat ja üheselt mõistetavat sõnastust;
-3. esitab ja põhjendab oma tööd suuliselt.
+1. leiab teemakohaseid allikaid, teeb neist kokkuvõtte oma sõnadega ja viitab neile;
+2. koostab intervjuu küsimused ja kirjutab sihtrühmale (õpetajale) selgeid juhiseid ja ülesandetekste;
+3. kohandab keelekasutust lugejale ja parandab teksti tagasiside põhjal;
+4. esitab ja põhjendab oma tööd suuliselt.
 
 | Õpitulemus | Projekti osa | Tõend |
 |---|---|---|
-| 1 | Õpetaja ülesande ja juhise kirjutamine prototüüpi | Prototüübi tekstid |
-| 2 | Tekstide parandamine pärast katset | Muudatuste ajalugu (enne ja pärast) |
-| 3 | Kaitsmine | Esitlus |
+| 1 | Sprint 1: teooria | [teooria](teooria.md) koos viidetega |
+| 2 | Sprint 1–3: intervjuu, stsenaariumid, prototüübi tekstid | Intervjuuküsimused, [stsenaariumid](stsenaariumid.md), prototüübi tekstid |
+| 3 | Sprint 3: tekstide parandamine pärast katset | Muudatuste ajalugu (enne ja pärast) |
+| 4 | Sprint 4 ja kaitsmine | Esitlus |
 
 ## Kunst
 
@@ -51,11 +65,12 @@ Digirada on lõimitud digiloovtöö. Projekt arendab kolme aine õpitulemusi ja 
 
 | Õpitulemus | Projekti osa | Tõend |
 |---|---|---|
-| 1 | Sprint 3: täpsem prototüüp | Prototüübi vaated |
-| 2 | Sprint 3 ja 4: kujunduse viimistlus | Värvide ja kirja valik, põhjendus |
-| 3 | Kaitsmine | Esitluse osa kujundusest |
+| 1 | Sprint 2 ja 3: paberprototüübi paigutus, digitaalse prototüübi vaated | Paberprototüübi foto, prototüübi vaated |
+| 2 | Sprint 3: värvid, kiri ja pildid | Värvide ja kirja valik |
+| 3 | Sprint 4 ja kaitsmine | Kujunduse põhjendus esitluses |
 
 ## Kuidas seda faili kasutada?
 
 - Täitke iga sprindi lõpus tõendite veerg: lisage lingid oma failidele ja issue'dele.
+- Aineõpetajad (eesti keel, kunst) annavad tagasisidet oma aine osale.
 - Kaitsmisel selgitage iga aine kohta vähemalt ühte õpitulemust ja näidake selle tõendit.

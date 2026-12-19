@@ -9,7 +9,9 @@ Jaga projekt väiksemateks tööperioodideks ehk sprintideks. Iga sprint võiks 
 3. Hi-Fi prototüübi loomine, lahenduse katsetamine
 4. HI-FI valmis prototüüp, ettevalmistus kaitsmiseks, kokkuvõtete tegemine
 
-Projekt algab 1. septembril 2026 ja kaitsmine on mais 2027. Sprintide vahel on vaheajad.
+Projekt algab 1. septembril 2026 ja kaitsmine on jaanuaris 2027. Projekti jaoks on igal nädalal kindel aeg.
+
+Igal sprindil on jaotis **Lõiming**: see näitab, mis aine õpitulemusi selle sprindi töö arendab. Täpsemalt vaata [õpitulemustest](oppetulemused.md).
 
 Loe rohkem sprintide kohta [Digiloovtöö õpikust](https://web.htk.tlu.ee/informaatika/digiloovtoo/chapter/sprindi-moiste-ja-selle-koht-digiloovtoos/)  
 Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õpilasele.md)
@@ -40,6 +42,9 @@ Lisaks on sul alati võimalus toetuda [õpilase juhendile](../juhendid/juhend-õ
 ### Oodatav vahetulemus
 Igal liikmel on repos vähemalt üks commit, üks issue ja üks kommentaar.
 
+### Lõiming
+- **Digipädevus:** commit, issue, Kanban ja Discussions, turvaline koostöö veebis
+
 ### Tulemus
 Mis sai selle sprindi jooksul valmis?
 
@@ -50,7 +55,7 @@ Mis läks hästi? Mis vajab muutmist?
 
 ### Periood
 - Algus: 14.09.2026
-- Lõpp: 16.10.2026
+- Lõpp: 9.10.2026
 
 ### Eesmärk
 Saame aru, miks õpetajad digioskusi vajavad ja kuidas neid õppida. Valime digioskuse, mida meie Digirada toetab.
@@ -65,6 +70,10 @@ Saame aru, miks õpetajad digioskusi vajavad ja kuidas neid õppida. Valime digi
 ### Oodatav vahetulemus
 Täidetud teooria osa ja valitud digioskus.
 
+### Lõiming
+- **Informaatika:** probleemi ja kasutaja uurimine
+- **Eesti keel:** allikate leidmine ja kokkuvõte oma sõnadega, viitamine, intervjuuküsimuste koostamine
+
 ### Vastutajad
 - 
 - 
@@ -78,8 +87,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 2
 
 ### Periood
-- Algus: 26.10.2026
-- Lõpp: 18.12.2026
+- Algus: 12.10.2026
+- Lõpp: 13.11.2026
 
 ### Eesmärk
 Saame aru, kellele Digirada loome, ning paneme paberile või digitaalselt kirja, milline see esialgu välja võiks näha.
@@ -94,6 +103,11 @@ Saame aru, kellele Digirada loome, ning paneme paberile või digitaalselt kirja,
 ### Oodatav vahetulemus
 Persoonad, stsenaariumid ja paberprototüüp (foto repos).
 
+### Lõiming
+- **Informaatika:** persoonad, stsenaariumid, paberprototüüp
+- **Eesti keel:** stsenaariumid kui lühikesed jutustavad tekstid õpetaja vaatest
+- **Kunst:** paberprototüübi paigutus: mis on vaates tähtis ja kuhu see läheb
+
 ### Vastutajad
 - 
 - 
@@ -107,8 +121,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 3
 
 ### Periood
-- Algus: 4.01.2027
-- Lõpp: 26.02.2027
+- Algus: 16.11.2026
+- Lõpp: 18.12.2026
 
 ### Eesmärk
 Teeme prototüübist digitaalse versiooni ja katsetame seda päris kasutajaga.
@@ -123,6 +137,11 @@ Teeme prototüübist digitaalse versiooni ja katsetame seda päris kasutajaga.
 ### Oodatav vahetulemus
 Digitaalne prototüüp, katse tähelepanekud ja tehtud muudatused.
 
+### Lõiming
+- **Informaatika:** digitaalne prototüüp ja katse kasutajaga
+- **Eesti keel:** ülesande ja juhise tekstid õpetajale, nende parandamine pärast katset
+- **Kunst:** värvid, kiri ja kontrast vanemale õpetajale loetavaks
+
 ### Vastutajad
 - 
 - 
@@ -136,8 +155,8 @@ Mis läks hästi? Mis vajab muutmist?
 ## Sprint 4
 
 ### Periood
-- Algus: 8.03.2027
-- Lõpp: 23.04.2027
+- Algus: 4.01.2027
+- Lõpp: 15.01.2027
 
 ### Eesmärk
 Viimistleme prototüübi ja valmistume kaitsmiseks.
@@ -151,6 +170,12 @@ Viimistleme prototüübi ja valmistume kaitsmiseks.
 
 ### Oodatav vahetulemus
 Valmis prototüüp, lõppkokkuvõte ja esitlus.
+
+### Lõiming
+- **Informaatika:** viimased parandused, kokkuvõte
+- **Eesti keel:** esitlus ja oma töö suuline põhjendamine
+- **Kunst:** kujunduslike valikute põhjendamine kaitsmisel
+- **Digipädevus:** tehisaru kasutamise kirjeldus
 
 ### Vastutajad
 - 

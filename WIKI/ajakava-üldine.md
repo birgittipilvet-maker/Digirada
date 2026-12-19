@@ -6,12 +6,12 @@ Vajadusel muuda tabelit töö käigus.
 | Etapp | Mida selles etapis tehakse? | Kestvus |
 |---|---|---|
 | 0. Harjutus (1.09–11.09.2026) | GitHubi põhitõed: commit, issue, Kanban, Discussions | 2 nädalat |
-| 1. Taust (14.09–16.10.2026) | Teooria, vestlus õpetajaga, digioskuse valik | 5 nädalat |
-| 2. Persoonad ja paberprototüüp (26.10–18.12.2026) | Persoonad, stsenaariumid, ülesande kavand, paberprototüüp | 8 nädalat |
-| 3. Digitaalne prototüüp (4.01–26.02.2027) | Digitaalne prototüüp, katse õpetajaga, parandused | 8 nädalat |
-| 4. Viimistlus (8.03–23.04.2027) | Viimased parandused, lõppkokkuvõte, esitluse ettevalmistus | 7 nädalat |
-| 5. Kaitsmine (mai 2027) | Esitlus ja kaitsmine | 1 nädal |
-| Kokku | 1.09.2026 kuni mai 2027 | 31 nädalat |
+| 1. Taust (14.09–9.10.2026) | Teooria, vestlus õpetajaga, digioskuse valik | 4 nädalat |
+| 2. Persoonad ja paberprototüüp (12.10–13.11.2026) | Persoonad, stsenaariumid, ülesande kavand, paberprototüüp | 4 nädalat + vaheaeg |
+| 3. Digitaalne prototüüp (16.11–18.12.2026) | Digitaalne prototüüp, katse õpetajaga, parandused | 5 nädalat |
+| 4. Viimistlus (4.01–15.01.2027) | Viimased parandused, lõppkokkuvõte, esitluse ettevalmistus | 2 nädalat |
+| 5. Kaitsmine (18.01–22.01.2027) | Esitlus ja kaitsmine | 1 nädal |
+| Kokku | 1.09.2026 kuni 22.01.2027 | umbes 20 nädalat |
 
 ## Näited võimalikest etappidest
 
