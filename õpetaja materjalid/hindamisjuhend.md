@@ -90,10 +90,10 @@ Kirjelda ootused dokumenteerimisele.
 Kirjelda, milline peaks olema valminud lahendus.
 
 **Kriteeriumid (Digiraja prototüüp, näide):**
-- prototüübis on vähemalt üks õpetajale mõeldud ülesanne valitud digioskuse õppimiseks;
-- õpetaja saab ülesande kohta tagasiside (kuidas, on prototüübis näha);
-- prototüüp on persoona vajadustega kooskõlas (näiteks loetav ja lihtne vanemale õpetajale);
-- prototüüpi on katsetatud vähemalt ühe õpetajaga ja tagasiside põhjal on midagi muudetud.
+- prototüübis on vähemalt üks õpilasele mõeldud ülesanne valitud digioskuse õppimiseks;
+- õpilane saab ülesande kohta tagasiside (kuidas, on prototüübis näha);
+- prototüüp on persoona vajadustega kooskõlas (näiteks loetav ja arusaadav 8. klassi õpilasele);
+- prototüüpi on katsetatud vähemalt kahe klassikaaslasega ja tagasiside põhjal on midagi muudetud.
 
 **Tõendus:**
 - prototüübi link või failid;
@@ -149,7 +149,7 @@ Kaitsmisel esitab rühm oma prototüübi ja selgitab selle seost kolme aine õpi
 
 **Kaitsmisel näidatakse:**
 - probleemi ja sihtrühma (persoona);
-- prototüüpi ja seda, kuidas õpetaja seda kasutab;
+- prototüüpi ja seda, kuidas õpilane seda kasutab;
 - katse tulemust ja tehtud muudatusi;
 - iga aine (informaatika, eesti keel, kunst) kohta vähemalt ühte õpitulemust ja selle tõendit ([õpitulemused](../WIKI/oppetulemused.md));
 - iga rühmaliikme panust.
@@ -174,7 +174,7 @@ Tehisaru võib kasutada abivahendina, kui seda tehakse avatult.
 
 **Ei ole lubatud:**
 - persoonade, stsenaariumide või kokkuvõtete laskmine tehisarul valmis kirjutada ja esitamine enda tööna;
-- päris inimeste isikuandmete sisestamine tehisarule (näiteks vestluse õpetaja nimi või kool).
+- päris inimeste isikuandmete sisestamine tehisarule (näiteks klassikaaslase nimi või kool).
 
 **Kohustuslik:**
 - lõppkokkuvõttes on kirjas, milliseid tehisaru vahendeid kasutati, milleks ja millises töö osas;

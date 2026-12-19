@@ -4,16 +4,16 @@ Siin kirjeldab teie rühm, mida ja kellele te loote. Täitke tühjad kohad oma s
 
 ## Mis on Digirada?
 
-Digirada on õpikeskkond, kus **õpetaja** saab samm-sammult arendada oma digioskusi praktiliste ülesannete kaudu. Iga ülesande tulemus on kohe õppetöös kasutatav ja õpetaja saab kohe tagasisidet.
+Digirada on õpikeskkond, kus **8. klassi õpilane** saab samm-sammult arendada oma digioskusi praktiliste ülesannete kaudu. Iga ülesanne on seotud koolitööga ja õpilane saab kohe tagasisidet.
 
 **Teie olete projekti tegijad.** Te kavandate ja loote Digiraja prototüübi.
-**Kasutajad on õpetajad.** Seepärast on teie persoonad ja stsenaariumid õpetajatest.
+**Kasutajad on 8. klassi õpilased**, teie eakaaslased. Seepärast on teie persoonad ja stsenaariumid õpilastest.
 
 ## Probleem
 
-Digipädevus on riikliku õppekava üldpädevus ja selle kujundamine on iga aineõpetaja ülesanne. Selleks peab õpetaja ise digivahendeid kindlalt valdama. Paljudel õpetajatel puudub aga lihtne ja järjepidev võimalus oma oskusi arendada: täiendkoolitused on sageli ühekordsed ja üldised ning õpitu jääb kasutamata.
+Digipädevus on riikliku õppekava üldpädevus. Õpilase digipädevust kirjeldab õppija digipädevusmudel, mis põhineb Euroopa kodaniku digipädevuse raamistikul (DigComp): info- ja andmekirjaoskus, suhtlus ja koostöö, digisisu loome, turvalisus ja probleemilahendus. Õpilased kasutavad palju nutiseadmeid, aga õppimiseks vajalikud digioskused on väga erineval tasemel. Gümnaasiumis eeldatakse, et need oskused on juba olemas.
 
-Kirjutage oma sõnadega, kuidas teie seda probleemi näete (näiteks pärast vestlust mõne õpetajaga):
+Kirjutage oma sõnadega, kuidas teie seda probleemi näete (näiteks pärast vestlust klassikaaslastega):
 
 ## Projekti pealkiri
 
@@ -29,19 +29,19 @@ Kirjutage oma sõnadega, kuidas teie seda probleemi näete (näiteks pärast ves
 
 ## Valitud digioskus
 
-Millise digioskuse õppimist teie Digirada toetab? (näiteks ligipääsetava töölehe koostamine, esitluse kujundamine, tehisarule hea juhise kirjutamine)
+Millise digioskuse õppimist teie Digirada toetab? (näiteks usaldusväärse allika äratundmine, referaadi vormistamine, failide korrastamine pilves, turvaline parool, tehisarule hea juhise kirjutamine)
 
 ## Eesmärk
 
-Mida teie prototüüp õpetajale võimaldab?
+Mida teie prototüüp õpilasele võimaldab?
 
 ## Sihtrühm
 
-Õpetajad. Täpsustage: milline õpetaja (aine, vanus, kogemus digivahenditega)?
+8. klassi õpilased. Täpsustage: milline õpilane (huvid, kogemus digivahenditega, mis on raske)?
 
 ## Projekti tulemus
 
-Projekti lõpuks valmib Digiraja prototüüp, kus on vähemalt üks õpetajale mõeldud ülesanne koos tagasisidega.
+Projekti lõpuks valmib Digiraja prototüüp, kus on vähemalt üks õpilasele mõeldud ülesanne koos tagasisidega.
 
 ## Projekti peamised osad
 

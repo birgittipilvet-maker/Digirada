@@ -19,21 +19,21 @@ See fail aitab:
 Allpool on üks valmis näidisülesanne. Looge selle põhjal GitHubis esimene issue ja jätkake ise. Oskuse valik, ülesande sisu ja prototüübi lahendus jäävad teile.
 
 ### Pealkiri
-Õpetaja vajadus ja esimene ülesanne
+Õpilase vajadus ja esimene ülesanne
 
 ### Tüüp
 - ülesanne
 
 ### Kirjeldus
-Tutvuge õpetaja vajadusega. Valige üks digioskus, mille õpetaja võiks Digiraja abil omandada. Kavandage selle oskuse õppimiseks üks ülesanne ja looge sellest prototüüp.
+Uurige klassikaaslaste vajadusi. Valige õppija digipädevusmudelist üks digioskus, mille õpilane võiks Digiraja abil omandada. Kavandage selle oskuse õppimiseks üks ülesanne ja looge sellest prototüüp.
 
 **Valmis, kui:**
 - valitud digioskus on kirjas projekti kirjelduses;
-- õpetaja ülesanne on kirjeldatud (mida õpetaja teeb ja millist tagasisidet saab);
+- õpilase ülesanne on kirjeldatud (mida õpilane teeb ja millist tagasisidet saab);
 - ülesandest on paberprototüüp või visand.
 
 ### Miks see on vajalik?
-See on kogu projekti tuum: Digirada aitab õpetajal õppida ühe konkreetse oskuse.
+See on kogu projekti tuum: Digirada aitab õpilasel õppida ühe konkreetse oskuse.
 
 ### Seotud sprint
 Sprint 1 ja 2
@@ -49,10 +49,10 @@ Sprint 1 ja 2
 
 Need on soovituslikud. Kirjutage need allolevatesse plokkidesse lahti:
 - Rühma rollide jagamine
-- Vestlus õpetajaga
+- Vestlus klassikaaslastega
 - Persoonad ja stsenaariumid
 - Paberprototüüp
-- Katse õpetajaga
+- Katse klassikaaslastega
 - Esitluse ettevalmistus
 
 ## Issue 1

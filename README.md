@@ -1,19 +1,19 @@
 # Digirada
 
-**Digiloovtöö III kooliastmele:** kavandage ja looge õpikeskkonna prototüüp, kus õpetaja saab samm-sammult arendada oma digioskusi.
+**Digiloovtöö III kooliastmele:** kavandage ja looge õpikeskkonna prototüüp, kus 8. klassi õpilane saab samm-sammult arendada oma digioskusi.
 
 ## Mis on selle projekti mõte?
 
 Teie olete **projekti tegijad**. Kavandate ja loote Digiraja keskkonna prototüübi.
 
-Digiraja **kasutajad on õpetajad**. Seepärast uurite projekti käigus õpetajate vajadusi, loote õpetaja persoonad ja katsetate oma lahendust õpetajaga.
+Digiraja **kasutajad on 8. klassi õpilased**, teie eakaaslased. Seepärast uurite projekti käigus klassikaaslaste vajadusi, loote õpilaste persoonad ja katsetate oma lahendust klassikaaslastega.
 
 Projekt ei ole valmis. Kõik peamised otsused teete ise:
 * millise digioskuse õppimist teie Digirada toetab;
-* milline on õpetaja jaoks üks ülesanne ja kuidas ta saab tagasisidet;
+* milline on õpilase jaoks üks ülesanne ja kuidas ta saab tagasisidet;
 * milline näeb välja teie prototüüp.
 
-> Näide valmis lahendusest: [digirada.laserdaja.ee](https://digirada.laserdaja.ee). Kasutage seda ideede saamiseks, mitte kopeerimiseks.
+> Näide valmis lahendusest: [digirada.laserdaja.ee](https://digirada.laserdaja.ee). See on tehtud õpetajatele, teie teete oma Digiraja õpilastele. Kasutage seda ideede saamiseks, mitte kopeerimiseks.
 
 ## Kust alustada?
 
@@ -30,8 +30,10 @@ Projekt algab 1. septembril 2026, kaitsmine on jaanuaris 2027 (kokku umbes pool 
 |---|---|---|---|
 | 0 | 1.09–11.09.2026 | Harjutus | GitHubi põhitõed |
 | 1 | 14.09–9.10.2026 | Taust ja teooria | Teooria osa, valitud digioskus |
-| 2 | 12.10–13.11.2026 | Persoonad, stsenaariumid ja lihtne prototüüp | Õpetaja persoonad, paberprototüüp |
-| 3 | 16.11–18.12.2026 | Täpsem prototüüp ja katsetamine | Digitaalne prototüüp, katse õpetajaga |
+| Vaheaeg | 26.10–1.11.2026 | | |
+| 2 | 12.10–13.11.2026 | Persoonad, stsenaariumid ja lihtne prototüüp | Õpilaste persoonad, paberprototüüp |
+| 3 | 16.11–18.12.2026 | Täpsem prototüüp ja katsetamine | Digitaalne prototüüp, katse klassikaaslastega |
+| Vaheaeg | 21.12.2026–3.01.2027 | | |
 | 4 | 4.01–15.01.2027 | Viimistlus ja kaitsmine | Valmis prototüüp, kokkuvõte, esitlus |
 | Kaitsmine | 18.01–22.01.2027 | Esitlus | |
 
@@ -42,7 +44,7 @@ Projekt algab 1. septembril 2026, kaitsmine on jaanuaris 2027 (kokku umbes pool 
 | [Projekti kirjeldus](WIKI/projekti-kirjeldus.md) | Probleem, eesmärk, rollid |
 | [Teooria](WIKI/teooria.md) | Taust ja allikad |
 | [Persoonad](WIKI/persoonad.md) | Kes on teie kasutaja (üks näide on olemas) |
-| [Stsenaariumid](WIKI/stsenaariumid.md) | Kuidas õpetaja Digirada kasutab |
+| [Stsenaariumid](WIKI/stsenaariumid.md) | Kuidas õpilane Digirada kasutab |
 | [Õpitulemused](WIKI/oppetulemused.md) | Mida te selle projektiga õpite |
 | [Vahekokkuvõtted](WIKI/vahekokkuvõtted.md) | Iga sprindi lõpus |
 | [Retrospektiivid](WIKI/retrospektiivid.md) | Mis läks hästi, mida muuta |

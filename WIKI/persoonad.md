@@ -1,38 +1,38 @@
 # Persoonad
 
-Persoona on väljamõeldud inimene, kes esindab teie tüüpilist kasutajat. Digiraja kasutajad on **õpetajad**, seega on ka persoonad õpetajad.
+Persoona on väljamõeldud inimene, kes esindab teie tüüpilist kasutajat. Digiraja kasutajad on **8. klassi õpilased**, seega on ka persoonad õpilased. Võite lähtuda oma klassikaaslastest, aga ärge kasutage päris nimesid.
 
 Looge vähemalt kaks persoonat:
-1. **Peamine persoona:** õpetaja, kellele Digirada on mõeldud.
-2. **Teine persoona:** keegi, kes saab Digirajast samuti kasu, aga ei ole peamine kasutaja (näiteks teine õpetaja või kooli juht).
+1. **Peamine persoona:** 8. klassi õpilane, kellele Digirada on mõeldud.
+2. **Teine persoona:** keegi, kes saab Digirajast samuti kasu, aga ei ole peamine kasutaja (näiteks teistsuguse kogemusega õpilane, informaatikaõpetaja või klassijuhataja).
 
-**NB! Persoona 1 on näide. Lugege see läbi ja looge seejärel oma persoonad. Näite võite kustutada või asendada.** Parim persoona tuleb vestlusest päris õpetajaga.
+**NB! Persoona 1 on näide. Lugege see läbi ja looge seejärel oma persoonad. Näite võite kustutada või asendada.** Parim persoona tuleb vestlusest klassikaaslastega.
 
 ## Persoona 1 (näide)
 
 ### Nimi
-Anna Kiik
+Robin Lepik
 
 ### Vanus
-56
+14
 
 ### Taust
-Algklasside õpetaja väikelinna koolis, õpetanud üle 30 aasta. Kasutab arvutit e-päeviku ja e-kirjade jaoks, töölehti teeb Wordis.
+8. klassi õpilane. Kasutab iga päev telefoni (sotsiaalmeedia, mängud, videod), arvutis teeb ainult koolitöid. Referaadid kirjutab Google Docsis, aga vormistamine ja viitamine on segased.
 
 ### Vajadused
-Vajab lühikesi ja selgeid juhiseid, mida saab teha omas tempos. Tahab kohe näha, kas tegi õigesti.
+Vajab lühikesi ülesandeid, mida saab teha omas tempos. Tahab kohe näha, kas tegi õigesti.
 
 ### Ootused
-Õpitu peab olema kohe tunnis kasutatav. Ei taha pikka koolitust.
+Õpitu peab kohe koolitöös kasu tooma. Ei taha lugeda pikki juhendeid.
 
 ### Probleemid
-Täiendkoolitused on pikad ja üldised, pärast neid ununeb kõik. Kardab, et ei saa hakkama ja teised näevad tema vigu.
+Ei tea, kas internetist leitud info on usaldusväärne. Failid lähevad kaduma ja ta ei oska neid korrastada. Kardab, et teised näevad tema vigu.
 
 ### Motivatsioon
-Tahab teha õpilastele paremaid ja loetavamaid materjale ning mitte jääda noorematest kolleegidest maha.
+Tahab minna gümnaasiumisse, kus digioskusi juba eeldatakse, ja saada koolitöödega kiiremini valmis.
 
 ### Tsitaat
-*Õpetage mulle üks asi korraga ja näidake, kas ma tegin õigesti.*
+*Telefonis oskan kõike, aga arvutis referaati korralikult vormistada ei oska.*
 
 ## Persoona 2
 

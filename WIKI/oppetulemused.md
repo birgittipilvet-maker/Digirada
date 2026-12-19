@@ -38,14 +38,14 @@ Iga aine läbib projekti nagu niit: alguses kogutakse ja kavandatakse, keskel lu
 |---|---|---|
 | 1 | Sprint 2: persoonad ja stsenaariumid | [persoonad](persoonad.md), [stsenaariumid](stsenaariumid.md) |
 | 2 | Sprint 2 ja 3: prototüübid | Paberprototüübi foto, digitaalne prototüüp |
-| 3 | Sprint 3: katse õpetajaga | Katse tähelepanekud ja tehtud muudatused |
+| 3 | Sprint 3: katse klassikaaslastega | Katse tähelepanekud ja tehtud muudatused |
 | 4 | Kõik sprindid | [Sprintide ajakava](ajakava-sprindid.md), issue'd, [retrospektiivid](retrospektiivid.md) |
 
 ## Eesti keel
 
 Õpilane:
 1. leiab teemakohaseid allikaid, teeb neist kokkuvõtte oma sõnadega ja viitab neile;
-2. koostab intervjuu küsimused ja kirjutab sihtrühmale (õpetajale) selgeid juhiseid ja ülesandetekste;
+2. koostab intervjuu küsimused ja kirjutab sihtrühmale (eakaaslasele) selgeid juhiseid ja ülesandetekste;
 3. kohandab keelekasutust lugejale ja parandab teksti tagasiside põhjal;
 4. esitab ja põhjendab oma tööd suuliselt.
 
@@ -60,7 +60,7 @@ Iga aine läbib projekti nagu niit: alguses kogutakse ja kavandatakse, keskel lu
 
 Õpilane:
 1. kujundab kasutajaliidese, arvestades loetavust, kontrasti ja paigutust;
-2. valib värvid, kirja ja pildid sihtrühma (sh vanemate õpetajate) vajadusi arvestades;
+2. valib värvid, kirja ja pildid sihtrühma (8. klassi õpilaste) vajadusi arvestades;
 3. põhjendab oma kujunduslikke valikuid.
 
 | Õpitulemus | Projekti osa | Tõend |

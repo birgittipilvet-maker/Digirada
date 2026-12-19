@@ -15,22 +15,23 @@ Pärast persoonade loomist tehakse kasutamise stsenaariumid.md ehk jutustused v�
 ## Stsenaarium 1 (näide)
 
 ### Pealkiri
-Anna Kiik soovib oma digipädevust arendada
+Robin tahab oma digioskusi enne gümnaasiumi parandada
 
 ### Kes seda teeb?
-Anna Kiik, algklasside õpetaja
+Robin Lepik, 8. klassi õpilane
 
 ### Mida ta tahab teha?
-Ta tahab oma digipädevust hinnata ja selle taset tõsta 
+Ta tahab teada, milliseid digioskusi ta juba valdab ja mida peaks juurde õppima
 
 ### Kuidas see toimub?
-1. Anna saab koodi, millega logib keskkonda 
-2. Ta läbib enesetesti
-3. Peale seda saab ta suunised edasisteks tegevusteks
-4. Saab testida oma digipädevusi ja vastavalt suunitlustele õppematerjali läbida. Seejärel valida sobivad testid. 
+1. Robin logib õpetajalt saadud koodiga keskkonda
+2. Ta teeb lühikese enesetesti
+3. Keskkond soovitab talle oskuse, mida harjutada (näiteks usaldusväärse allika äratundmine)
+4. Ta teeb ühe lühikese ülesande ja saab kohe tagasisidet
+5. Ta näeb, kuidas tema oskus paranes
 
 ### Mis on tulemus?
-Anna saab õpitud oskusi enda töös kasutada ja seeläbi tööd lihtsustada
+Robin oskab järgmises referaadis allikaid paremini valida ja tunneb end gümnaasiumi ees kindlamalt
 
 ---
 

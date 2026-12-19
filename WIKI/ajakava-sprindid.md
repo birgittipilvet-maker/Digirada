@@ -58,12 +58,12 @@ Mis läks hästi? Mis vajab muutmist?
 - Lõpp: 9.10.2026
 
 ### Eesmärk
-Saame aru, miks õpetajad digioskusi vajavad ja kuidas neid õppida. Valime digioskuse, mida meie Digirada toetab.
+Saame aru, milliseid digioskusi 8. klassi õpilane vajab ja kuidas neid õppida. Valime digioskuse, mida meie Digirada toetab.
 
 ### Stardiülesanded
 - [ ] Lugege läbi projekti kirjeldus ja täitke oma rühma andmed
-- [ ] Leidke 2 kuni 3 allikat õpetajate digipädevuse kohta ja tehke lühikokkuvõte failis teooria.md
-- [ ] Rääkige ühe õpetajaga: mis digioskus tal puudu on?
+- [ ] Tutvuge õppija digipädevusmudeliga (Harno) ja leidke veel 1 kuni 2 allikat õpilaste digipädevuse kohta. Tehke lühikokkuvõte failis teooria.md
+- [ ] Rääkige 2 kuni 3 klassikaaslasega: mis digioskus neil õppimisel puudu on?
 - [ ] Valige üks digioskus ja kirjutage valik projekti kirjeldusse
 - [ ] (lisage oma ülesanded)
 
@@ -94,9 +94,9 @@ Mis läks hästi? Mis vajab muutmist?
 Saame aru, kellele Digirada loome, ning paneme paberile või digitaalselt kirja, milline see esialgu välja võiks näha.
 
 ### Stardiülesanded
-- [ ] Looge vähemalt kaks õpetaja persoonat (üks näide on olemas)
-- [ ] Kirjutage vähemalt kaks stsenaariumi: kuidas õpetaja Digirada kasutab
-- [ ] Kavandage õpetajale üks ülesanne valitud digioskuse õppimiseks
+- [ ] Looge vähemalt kaks õpilase persoonat (üks näide on olemas), võite lähtuda klassikaaslastest
+- [ ] Kirjutage vähemalt kaks stsenaariumi: kuidas õpilane Digirada kasutab
+- [ ] Kavandage õpilasele üks ülesanne valitud digioskuse õppimiseks
 - [ ] Joonistage paberprototüüp: avaleht, ülesanne ja tagasiside
 - [ ] (lisage oma ülesanded)
 
@@ -105,7 +105,7 @@ Persoonad, stsenaariumid ja paberprototüüp (foto repos).
 
 ### Lõiming
 - **Informaatika:** persoonad, stsenaariumid, paberprototüüp
-- **Eesti keel:** stsenaariumid kui lühikesed jutustavad tekstid õpetaja vaatest
+- **Eesti keel:** stsenaariumid kui lühikesed jutustavad tekstid õpilase vaatest
 - **Kunst:** paberprototüübi paigutus: mis on vaates tähtis ja kuhu see läheb
 
 ### Vastutajad
@@ -130,7 +130,7 @@ Teeme prototüübist digitaalse versiooni ja katsetame seda päris kasutajaga.
 ### Stardiülesanded
 - [ ] Looge digitaalne prototüüp (näiteks Figma, Canva või Google Slides)
 - [ ] Kujundage vaated loetavaks: kiri, värvid, nupud
-- [ ] Katsetage prototüüpi vähemalt ühe õpetajaga ja kirjutage tähelepanekud üles
+- [ ] Katsetage prototüüpi vähemalt kahe klassikaaslasega ja kirjutage tähelepanekud üles
 - [ ] Tehke tähelepanekute põhjal vähemalt üks muudatus
 - [ ] (lisage oma ülesanded)
 
@@ -139,8 +139,8 @@ Digitaalne prototüüp, katse tähelepanekud ja tehtud muudatused.
 
 ### Lõiming
 - **Informaatika:** digitaalne prototüüp ja katse kasutajaga
-- **Eesti keel:** ülesande ja juhise tekstid õpetajale, nende parandamine pärast katset
-- **Kunst:** värvid, kiri ja kontrast vanemale õpetajale loetavaks
+- **Eesti keel:** ülesande ja juhise tekstid eakaaslasele, nende parandamine pärast katset
+- **Kunst:** värvid, kiri ja kontrast 8. klassi õpilasele loetavaks ja kutsuvaks
 
 ### Vastutajad
 - 
