@@ -112,7 +112,7 @@ Seda kasutatakse siis, kui tahetakse teha muudatusi nii, et põhitöö jääks s
 ## Main branch
 
 Main branch on repositooriumi peamine haru.  
-Seda võib mõelda kui projekti põhiversioonina.
+Seda võib mõelda kui projekti põhiversiooni.
 
 ## Assign
 
@@ -172,7 +172,7 @@ Koosolek, mille kohta koostatakse memo. Koosolekul räägitakse nii omavahelises
 | projekt | repositoorium | peamine tööruum |
 | ülesanne / issue | issue | konkreetne tööülesanne või probleem |
 | wiki | WIKI kaust või GitHub Wiki | dokumentatsioon ja juhendid |
-| tahvel / töövoog | Projects / Kanban-vaade | töö järje jälgimine |
+| tahvel / töövoog | Projects / Kanban-vaade | tööjärje jälgimine |
 | sprint | sprint või iteration | lühem tööperiood |
 | tegevuste jälgimine | issue'd, Projects, commitid | töö käigu jälgimine |
 
