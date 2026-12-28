@@ -109,7 +109,7 @@ Kasutaja: inimene, kes hakkab sinu teenust või toodet kasutama. Selle jaoks tul
 - Mida ta vajab?
 - Mis probleem tal on?
 
-Kui sa ei mõtle probleemile ja kasutajale, võte teha kogemata lahenduse, mida ei ole kellelgi vaja või millest on raske aru saada. Hea toode või teenus ei tähenda seda, et see peab kõigile sobima. See peab esmalt sobima teie kliendile või kasutajale.
+Kui sa ei mõtle probleemile ja kasutajale, võid teha kogemata lahenduse, mida ei ole kellelgi vaja või millest on raske aru saada. Hea toode või teenus ei tähenda seda, et see peab kõigile sobima. See peab esmalt sobima teie kliendile või kasutajale.
 
 ### Persoonad ehk tegelaskujud
 
@@ -201,7 +201,7 @@ Teine võimalus on seda teha **Issues** vaates, kus saad kohe luua uue ülesande
 
 ### Alamülesanded ehk subissued
 
-Suurema ülesande sees võid kasutada subissuede osa. See aitab hoida suuremad tegevused väiksemate ja jälgitavate sammudena.  
+Suurema ülesande sees võid kasutada subissue osa. See aitab hoida suuremad tegevused väiksemate ja jälgitavate sammudena.  
 Näiteks:
 **Issue:** kaitsmiseks ettevalmistamine
 **Subissued:**
@@ -209,7 +209,7 @@ Näiteks:
 - Loo liftikõne
 - Valmista ette lühike keskkonna demo (ehk näita kuidas keskkond töötab)
 
-**Soovitus:** subissude loomisel soovitame kasutada loogikat, kus issue on märgitud #24 ja subissued vastavalt #24-1, #24-2 jne. Issuedele antakse number automaatselt. Subissudele saad need numbrid ise anda.
+**Soovitus:** subissue loomisel soovitame kasutada loogikat, kus issue on märgitud #24 ja subissued vastavalt #24-1, #24-2 jne. Issuedele antakse number automaatselt. Subissudele saad need numbrid ise anda.
 
 #### Selliselt võiks olla näide:
 
@@ -218,7 +218,7 @@ Näiteks:
 #24-2 valmistu kaitsmiseks: loo liftikõne
 #24-3 valmistu kaitsmiseks: valmista ette lühike keskkonna demo
 
-Subissuede loomisega näed all edenemiseprotsenti ja ka seda, mitu subissuet on ühe issue alla loodud. See on markeeritud lillana.
+Subissue loomisega näed all edenemiseprotsenti ja ka seda, mitu subissuet on ühe issue alla loodud. See on markeeritud lillana.
 
 ## 7. Kasuta Kanbani ehk projects vaadet
 
@@ -274,7 +274,7 @@ Töö käigus võiksid järgida lihtsat töövoogu:
 4. lisa tulemused või muudatused WIKIsse ja tee märge kommentaarina ka issue alla
 5. märgi ülesanne **tagasisidestamisel** veergu, kui see on valmis
 
-Jälgi, et kogu su töö oleks ka teistele ja juhendajale nähtav. Märgi täpselt ära, mis sa tegid ja kus. Samal ajal jälgi ka teiste tööd ja arutle kommentaariumid ülesande üle.
+Jälgi, et kogu su töö oleks ka teistele ja juhendajale nähtav. Märgi täpselt ära, mis sa tegid ja kus. Samal ajal jälgi ka teiste tööd ja arutle kommentaariumites ülesande üle.
 
 ## 10. Levinud vead 
 
