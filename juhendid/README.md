@@ -18,7 +18,7 @@ Juhendid aitavad aru saada:
 - [`juhend-issuede-kohta.md`](./juhend-issuede-kohta.md) – juhend issue'de kasutamiseks
 - [`Markdown-juhend.md`](./Markdown-juhend.md) – juhend Markdowni kasutamiseks
 - [`kanban.md`](./kanban.md) – juhend projektitahvli, sprintide ja tööetappide loogika kasutamiseks
-- [`edasijõudnutele-wiki-ja-discussions.md`](./edasij%C3%B5udnutele-wiki-ja-discussions.md) – lisavõimalused neile, kes soovivad kasutada GitHub Wiki või Discussionsi
+- [`wiki-kasutamine.md`](./wiki-kasutamine.md) ja [`discussions-kasutamine.md`](./discussions-kasutamine.md) – lisavõimalused neile, kes soovivad kasutada GitHub Wiki või Discussionsi
 
 ## Millest alustada
 
@@ -27,7 +27,7 @@ Juhendid aitavad aru saada:
 - Kui tahad aru saada GitHubi mõistetest, ava fail [`mõisted-githubis.md`](./m%C3%B5isted-githubis.md).
 - Kui tahad õppida issue'sid kasutama, ava fail [`juhend-issuede-kohta.md`](./juhend-issuede-kohta.md).
 - Kui vajad abi vormindamisel, ava fail [`Markdown-juhend.md`](./Markdown-juhend.md).
-- Kui kasutate projektitahvlit ja sprinte, ava fail [`kanban-ja-scrum.md`](./kanban-ja-scrum.md).
+- Kui kasutate projektitahvlit ja sprinte, ava fail [`kanban.md`](./kanban.md).
 
 ## Kuidas see juhendite kaust sobitub malliga?
 

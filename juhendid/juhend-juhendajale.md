@@ -166,7 +166,7 @@ Digiloovtöö võib jaotada selgelt nähtavateks tööetappideks (tsüklid ehk s
 Selleks, et asuda sprintide ajakava koostamise ning planeerimise juurde, on oluline üle kontrollida, et oleksid tehtud järgnevad tegevused: ideede kogumine (brainstorming), ideede läbiarutamine, sobivate ideede valimine, rühmade moodustamine, rollide jagamine, vastutuse jaotamine, teema valimine ja kinnitamine ning avalduse esitamine, reaalmõtlemise liivakasti harjutuse läbimine ning GitHubi keskkonnaga tutvumine.  
 
 ### Sprindid
-Faili sprintide jaoks leiab [ajakava-sprindid.md](..WIKI/ajakava-sprindid.md)  
+Faili sprintide jaoks leiab [ajakava-sprindid.md](../WIKI/ajakava-sprindid.md)  
 - Teooriaga tutvumine, läbitöötamine ning teoreetilise osa koostamine
 - Persoonade ja stsenaariumite loomine, nende kinnitamine ning Lo-FI prototüübi loomine
 - Hi-Fi prototüübi loomine ja testimine

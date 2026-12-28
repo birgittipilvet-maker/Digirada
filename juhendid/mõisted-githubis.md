@@ -140,7 +140,7 @@ Seda kasutatakse näiteks:
 Projects on GitHubi tööriist, kus saab issue'sid ja muud tööd vaadata näiteks tabeli, tahvli või ajajoone kujul.
 
 **Vaata ka:**
-- [Kanban ja Scrum](./kanban-ja-scrum.md)
+- [Kanban ja Scrum](./kanban.md)
 
 ## Kanban
 
@@ -152,7 +152,7 @@ Tööülesanded liiguvad tavaliselt ühest staatusest teise, näiteks:
 - valmis
 
 **Vaata ka:**
-- [Kanban ja Scrum](./kanban-ja-scrum.md)
+- [Kanban ja Scrum](./kanban.md)
 
 ## Sprint
 
@@ -160,7 +160,7 @@ Sprint on lühem tööperiood, mille jooksul keskendutakse kindlatele ülesannet
 
 **Vaata ka:**
 - [Ajakava (sprindid)](../WIKI/ajakava-sprindid.md)
-- [Kanban ja Scrum](./kanban-ja-scrum.md)
+- [Kanban ja Scrum](./kanban.md)
 
 ## Retrospektiiv
 Koosolek, mille kohta koostatakse memo. Koosolekul räägitakse nii omavahelisest koostööst, tegevustest kui ka edasisest plaanist.
@@ -177,7 +177,7 @@ Koosolek, mille kohta koostatakse memo. Koosolekul räägitakse nii omavahelises
 | tegevuste jälgimine | issue'd, Projects, commitid | töö käigu jälgimine |
 
 **Vaata ka:**
-- [Kanban ja Scrum](./kanban-ja-scrum.md)
+- [Kanban ja Scrum](./kanban.md)
 - [Juhend issue'de kohta](./juhend-issuede-kohta.md)
 - [Wiki kasutamise juhend](./wiki-kasutamine.md)
 
