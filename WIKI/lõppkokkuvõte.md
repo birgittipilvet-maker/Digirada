@@ -34,6 +34,13 @@ Selgita, kas saavutasite oma eesmärgi täielikult, osaliselt või on midagi vee
 - 
 - 
 
+## Kus ja kuidas kasutasime tehisaru?
+
+Kirjuta, millist vahendit kasutasite, milleks ja millises töö osas. Kui te tehisaru ei kasutanud, kirjuta ka see.
+
+- 
+- 
+
 ## Lõppmõte
 
 Kirjuta 1–3 lausega, milline oli teie projekti kõige olulisem tulemus või kogemus.

@@ -226,7 +226,7 @@ Persoonade loomisel saate kasutada ka näiteks [Digiõpikus](https://web.htk.tlu
 
 ### Stsenaariumid
 
-Pärast persoonade loomist tehakse kasutamise stsenaariumid ehk jutustused või lood, mis kirjeldavad kuidas kasutajad seda toodet või teenust kasutavad. Täpsemalt seda, kuidas kasutaja käitub, mõtleb ja tunneb. Stsenaariumis ei kirjeldata kasutajaliidese üksikasju või kujundust.  
+Pärast persoonade loomist tehakse kasutamise stsenaariumid ehk jutustused või lood, mis kirjeldavad, kuidas kasutajad seda toodet või teenust kasutavad. Täpsemalt seda, kuidas kasutaja käitub, mõtleb ja tunneb. Stsenaariumis ei kirjeldata kasutajaliidese üksikasju või kujundust.  
 
 Stsenaariumite dokumendi leiab [stsenaariumid.md](../WIKI/stsenaariumid.md)
 
